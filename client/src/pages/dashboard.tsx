@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -15,7 +15,7 @@ export default function Dashboard() {
   const [, setLocation] = useLocation();
   const [isSaving, setIsSaving] = useState(false);
 
-  // Mock current user data
+  // Mock current user data with localStorage persistence
   const [profile, setProfile] = useState({
     name: "Rajesh Kumar",
     phone: "9876543210",
@@ -25,9 +25,25 @@ export default function Dashboard() {
     description: "I have been stitching clothes for women and men for 15 years. Specialized in wedding suits and traditional wear."
   });
 
+  // Load profile from localStorage on mount
+  useEffect(() => {
+    const savedProfile = localStorage.getItem("skillbridge_profile");
+    if (savedProfile) {
+      try {
+        setProfile(JSON.parse(savedProfile));
+      } catch (e) {
+        console.error("Failed to load profile from localStorage");
+      }
+    }
+  }, []);
+
   const handleSaveProfile = (e: React.FormEvent) => {
     e.preventDefault();
     setIsSaving(true);
+    
+    // Save to localStorage
+    localStorage.setItem("skillbridge_profile", JSON.stringify(profile));
+    
     setTimeout(() => {
       setIsSaving(false);
       toast({
