@@ -1,0 +1,150 @@
+Act as a senior full-stack web developer and product designer. Build a complete website prototype called SkillBridge.
+
+Project Goal
+
+SkillBridge is a social platform designed to help rural and informal workers showcase their real-life skills, even if they do not have formal education or certificates.
+
+Many skilled workers such as tailors, carpenters, mechanics, electricians, farmers, cooks, and artisans work for many years but remain invisible online because platforms focus on resumes and certificates. SkillBridge solves this by allowing users to create skill-based profiles instead of certificate-based resumes.
+
+The platform should be simple, clean, and easy for first-time internet users.
+
+Core Features
+1. User Registration
+
+Users should be able to sign up using:
+
+Name
+
+Phone number or email
+
+Location (Village/Town/City)
+
+Skill category
+
+2. Skill Profile Page
+
+Each user should have a profile containing:
+
+Name
+
+Profile photo
+
+Skill category
+
+Years of experience
+
+Location
+
+Description of their work
+
+Contact button
+
+3. Work Gallery
+
+Users can upload photos of their work as proof of their skills.
+
+Examples:
+
+Tailor uploads stitched clothes
+
+Carpenter uploads furniture
+
+Mechanic uploads repaired vehicles
+
+4. Ratings and Reviews
+
+Customers can:
+
+Rate workers using a 1–5 star rating
+
+Write short reviews
+
+This creates community trust without certificates.
+
+5. Search and Discovery
+
+Visitors should be able to search for workers by:
+
+Skill type (Tailor, Plumber, Carpenter, etc.)
+
+Location
+
+Display results as cards showing nearby workers.
+
+6. Simple Dashboard
+
+Logged-in users should have a dashboard where they can:
+
+Edit their profile
+
+Upload work photos
+
+View ratings and reviews
+
+Pages Needed
+
+Create the following pages:
+
+1. Home Page
+Explain the mission of SkillBridge:
+"Connecting skilled workers without certificates to people who need their services."
+
+Include:
+
+Search bar
+
+Featured workers
+
+Call-to-action to join
+
+2. Register Page
+
+3. Login Page
+
+4. User Profile Page
+
+5. Search Results Page
+
+6. Dashboard Page
+
+Design Requirements
+
+Very clean interface
+
+Large buttons for easy use
+
+Mobile-friendly layout
+
+Simple colors (blue, white, green)
+
+Easy navigation
+
+The design should feel welcoming for village users and first-time internet users.
+
+Tech Stack
+
+Use a simple beginner-friendly stack:
+
+Frontend:
+
+HTML
+
+CSS
+
+JavaScript
+
+Backend:
+
+Node.js with Express
+
+Database:
+
+SQLite or simple JSON database for prototype
+
+Additional Feature
+
+Add a “Nearby Skilled Workers” section on the homepage to help users quickly find workers in their area.
+
+Final Goal
+
+Create a working prototype that demonstrates how SkillBridge can help millions of skilled workers gain digital visibility and economic opportunities, even without formal certificates
